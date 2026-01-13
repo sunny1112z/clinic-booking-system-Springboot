@@ -1,4 +1,4 @@
-package com.entity;
+package com.clinic_booking_system.entity;
 
 import jakarta.persistence.*;
 import lombok.AllArgsConstructor;
@@ -7,7 +7,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 @Entity
-@Table
+@Table(name = "roles")
 @Data
 @NoArgsConstructor
 @AllArgsConstructor

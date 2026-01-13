@@ -1,11 +1,12 @@
-package com.service.Implementation;
+package com.clinic_booking_system.service.Implementation;
 
-import com.entity.Role;
-import com.repository.RoleRepository;
-import com.service.Interface.RoleService;
+import com.clinic_booking_system.entity.Role;
+import com.clinic_booking_system.repository.RoleRepository;
+import com.clinic_booking_system.service.Interface.RoleService;
+import org.springframework.stereotype.Service;
 
 import java.util.List;
-
+@Service
 public class RoleServiceImpl implements RoleService  {
     private final RoleRepository repository;
     public  RoleServiceImpl( RoleRepository repository){
@@ -21,7 +22,7 @@ public class RoleServiceImpl implements RoleService  {
 
     @Override
     public List<Role> getAllRoles() {
-        return repository.getAll();
+        return repository.findAll();
     }
 
     @Override
