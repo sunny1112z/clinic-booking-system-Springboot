@@ -22,6 +22,7 @@ public class RoleController {
     public ResponseEntity<List<Role>> getAllRoles() {
         return ResponseEntity.ok(roleService.getAllRoles());
     }
+
     @PostMapping
     public ResponseEntity<Role> createRole(@RequestBody Role role) {
         Role savedRole = roleService.createRole(role);

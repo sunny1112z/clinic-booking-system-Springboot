@@ -6,6 +6,6 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 @ResponseStatus(HttpStatus.CONFLICT)
 public class ResourceAlreadyExistsException  extends RuntimeException{
  public  ResourceAlreadyExistsException(String resourceName,String value){
-     super(resourceName +"already exits"+ value);
+     super(resourceName +" " + value +" is already exits");
  }
 }
