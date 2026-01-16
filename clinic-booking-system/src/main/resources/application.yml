@@ -3,7 +3,7 @@ spring:
     name: clinic-booking-system
 
   datasource:
-    url: jdbc:mysql://localhost:3306/clinic_booking_system?serverTimezone=Asia/Ho_Chi_Minh&useSSL=false
+    url: jdbc:mysql://localhost:3306/clinic_db?serverTimezone=Asia/Ho_Chi_Minh&useSSL=false
     username: root
     password: 123456
     driver-class-name: com.mysql.cj.jdbc.Driver

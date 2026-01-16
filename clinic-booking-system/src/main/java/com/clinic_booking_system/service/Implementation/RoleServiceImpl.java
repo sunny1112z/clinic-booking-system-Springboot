@@ -27,17 +27,17 @@ public class RoleServiceImpl implements RoleService  {
     }
 
     @Override
-    public Role getRoleById(Long roleId) {
+    public Role getRoleById(int roleId) {
         return null;
     }
 
     @Override
-    public Role updateRoleById(Long roleId) {
+    public Role updateRoleById(int roleId) {
         return null;
     }
 
     @Override
-    public void deleteRoleById(Long roleId) {
+    public void deleteRoleById(int roleId) {
 
     }
 }

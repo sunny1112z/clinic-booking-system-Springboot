@@ -5,11 +5,21 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0b2440c7-7fd4-4122-80a5-20fa6b5c0b3b" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/exception/GlobalExceptionHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/gradle.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/gradle.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/controller/RoleController.java" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/controller/RoleController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/exception/ResourceAlreadyExistsException.java" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/exception/ResourceAlreadyExistsException.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/dto/request/CreateUserRequest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/dto/response/UserResponse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/entity/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/repository/UserRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/service/Implementation/UserServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/service/Interface/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/validation/UserValidator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clinic-booking-system/build.gradle" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/build.gradle" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/entity/Role.java" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/entity/Role.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/repository/RoleRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/repository/RoleRepository.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/service/Implementation/RoleServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/service/Implementation/RoleServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/service/Interface/RoleService.java" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/java/com/clinic_booking_system/service/Interface/RoleService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/clinic-booking-system/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/clinic-booking-system/src/main/resources/application.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -24,6 +34,7 @@
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
       <list>
+        <option value="Interface" />
         <option value="Class" />
       </list>
     </option>
@@ -31,55 +42,58 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "sunny1112z"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;sunny1112z&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/sunny1112z/clinic-booking-system-Springboot.git",
-    "accountId": "c6900658-39d9-43a1-8afc-83d8f419d699"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/sunny1112z/clinic-booking-system-Springboot.git&quot;,
+    &quot;accountId&quot;: &quot;c6900658-39d9-43a1-8afc-83d8f419d699&quot;
   }
-}]]></component>
+}</component>
   <component name="McpProjectServerCommands">
     <commands />
     <urls />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0
-}]]></component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
   <component name="ProjectId" id="38D7AFE568dhRat6wyU49rEs0kB" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "Gradle.Build clinic-booking-system.executor": "Run",
-    "RequestMappingsPanelOrder0": "0",
-    "RequestMappingsPanelOrder1": "1",
-    "RequestMappingsPanelWidth0": "75",
-    "RequestMappingsPanelWidth1": "75",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "Spring Boot.ClinicBookingSystemApplication.executor": "Run",
-    "git-widget-placeholder": "master",
-    "ignore.virus.scanning.warn.message": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "D:/Project/New folder/clinic-booking-system-Springboot",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "advanced.settings",
-    "vue.rearranger.settings.migration": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Gradle.Build clinic-booking-system.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.ClinicBookingSystemApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Project/New folder/clinic-booking-system-Springboot&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;advanced.settings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="ClinicBookingSystemApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="com.clinic-booking-system.main" />
@@ -104,7 +118,8 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1768322142544</updated>
-      <workItem from="1768322143693" duration="677000" />
+      <workItem from="1768322143693" duration="731000" />
+      <workItem from="1768559001298" duration="10940000" />
     </task>
     <servers />
   </component>

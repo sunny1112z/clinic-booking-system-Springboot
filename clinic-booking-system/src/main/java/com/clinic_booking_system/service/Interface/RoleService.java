@@ -8,7 +8,7 @@ import java.util.List;
 public interface RoleService {
     Role createRole (Role role);
     List<Role>  getAllRoles();
-    Role getRoleById (Long roleId);
-    Role updateRoleById (Long roleId);
-    void deleteRoleById (Long roleId);
+    Role getRoleById (int roleId);
+    Role updateRoleById (int roleId);
+    void deleteRoleById (int roleId);
 }
